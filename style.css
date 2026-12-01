@@ -1,0 +1,157 @@
+
+
+body {
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #F5FAFF;
+    color: #222;
+}
+
+header {
+    background-color: #164E83;
+    color: white;
+    padding: 15px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+main {
+    max-width: 850px;
+    margin: auto;
+    padding: 30px;
+}
+
+.inicio {
+    text-align: center;
+    padding: 25px 0;
+}
+
+.inicio h1 {
+    color: #164E83;
+    font-size: 28px;
+}
+
+.inicio p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.botao, button {
+    background-color: #164E83;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#cardapio {
+    margin-top: 35px;
+}
+
+h2 {
+    color: #164E83;
+}
+
+.produtos {
+    display: flex;
+    gap: 15px;
+}
+
+.produto {
+    background-color: #DCEEFF;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.produto h3 {
+    color: #164E83;
+    font-size: 16px;
+}
+
+.produto p {
+    font-size: 13px;
+}
+
+.destaque {
+    border: 2px solid #164E83;
+}
+
+#encomenda {
+    margin-top: 35px;
+}
+
+form {
+    background-color: white;
+    border: 1px solid #B5D5F2;
+    border-radius: 10px;
+    padding: 18px;
+    max-width: 320px;
+}
+
+form p {
+    font-size: 13px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #7BAAD6;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 12px;
+}
+
+footer {
+    background-color: #164E83;
+    color: white;
+    padding: 15px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    header, footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .produtos {
+        flex-direction: column;
+    }
+
+    main {
+        padding: 20px;
+    }
+}
+
